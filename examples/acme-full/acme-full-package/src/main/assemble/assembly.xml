@@ -55,8 +55,8 @@
           <artifact scope="provided"/>
           <artifact type="pom"/>
           <!-- given by Tomcat, or used only to compile -->
-          <artifact groupId="javax.servlet*"/>
-          <artifact groupId="jakarta.servlet*"/>
+          <artifact artifactId="javax.servlet-api"/>
+          <artifact artifactId="jakarta.servlet-api"/>
           <artifact artifactId="nuxeo-apt-extensions"/>
           <artifact artifactId="nuxeo-webengine-apt"/>
           <artifact groupId="nuxeo-studio"/>
