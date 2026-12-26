@@ -1,0 +1,19 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public**: no customer data, password or token. A bug has its own
+        [form](https://github.com/odzalasapp-inc/stratum-ecm/issues/new/choose).
+  - type: textarea
+    id: question
+    attributes:
+      label: What do you want to do?
+      description: What you tried, and where you are stuck.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Plugin, IDE and Nuxeo.
+      placeholder: Plugin 1.0.5, IntelliJ IDEA 2026.3, LTS 2023

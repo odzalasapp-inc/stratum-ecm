@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question on how to use the plugin
+    url: https://github.com/odzalasapp-inc/stratum-ecm/discussions/categories/q-a
+    about: Ask the community and the publisher in the discussions.
+  - name: Security vulnerability
+    url: https://github.com/odzalasapp-inc/stratum-ecm/security/advisories/new
+    about: Report it in private, never in a public issue.
+  - name: License, trial or invoice
+    url: https://github.com/odzalasapp-inc/stratum-ecm/blob/main/SUPPORT.md
+    about: Who to contact for each request.
+  - name: User guide
+    url: https://stratum.odzalasapp.fr/docs/user-guide.html
+    about: Every feature, menu and setting.

@@ -1,0 +1,178 @@
+name: Bug report
+description: The plugin does something wrong, fails or slows the IDE down
+title: "[Bug]: "
+labels: ["bug", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the report. **This page is public**: use invented names (`acme`, `contoso`).
+        An error window of the IDE? Send it from that window too: it carries the technical details.
+
+  - type: input
+    id: plugin-version
+    attributes:
+      label: "Plugin version"
+      description: "Settings | Plugins, or Nuxeo window | Help & Feedback | Report a problem."
+      placeholder: |-
+        1.0.5
+    validations:
+      required: true
+
+  - type: input
+    id: ide
+    attributes:
+      label: "IDE and its version"
+      description: "Help | About."
+      placeholder: |-
+        IntelliJ IDEA 2026.3 or WebStorm 2026.3
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: "Operating system"
+      options:
+        - "Windows"
+        - "macOS"
+        - "Linux"
+        - "Windows with WSL"
+        - "Remote development or dev container"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: nuxeo
+    attributes:
+      label: "Nuxeo version"
+      options:
+        - "LTS 2025"
+        - "LTS 2023"
+        - "LTS 2021"
+        - "Older than LTS 2021"
+        - "Another version"
+        - "No Nuxeo version involved"
+    validations:
+      required: true
+
+  - type: input
+    id: nuxeo-exact
+    attributes:
+      label: "Exact Nuxeo version"
+      description: "The hotfix, and the version of Web UI for a layout problem."
+      placeholder: |-
+        2023.58, Web UI 3.1.35
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Part of the plugin"
+      options:
+        - "Studio project, accounts and packages"
+        - "Modeler, Designer or translations"
+        - "Impact or Map"
+        - "Workflow"
+        - "Java inspections, operations and contributions"
+        - "Web UI, Polymer and layouts"
+        - "NXQL, documents or permissions"
+        - "Server Local or Server Remote"
+        - "Dev Stack (Docker)"
+        - "Hot reload or synchronization"
+        - "Tests"
+        - "LTS migration"
+        - "AI assistants (MCP or context file)"
+        - "Project wizard and generators"
+        - "License or trial"
+        - "Something else"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: project
+    attributes:
+      label: "Type of project"
+      options:
+        - "Studio project only"
+        - "Java (Maven) only"
+        - "Studio and Java together"
+        - "Web UI"
+        - "Another type"
+
+  - type: dropdown
+    id: server
+    attributes:
+      label: "Server used"
+      options:
+        - "No server"
+        - "Server Local"
+        - "Dev Stack (Docker)"
+        - "Server Remote"
+        - "A server started outside the IDE"
+
+  - type: dropdown
+    id: edition
+    attributes:
+      label: "Free or Pro"
+      options:
+        - "Free"
+        - "Pro trial"
+        - "Pro license"
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce"
+      description: "From an open project to the problem."
+      placeholder: |-
+        1. Open the Nuxeo window, tab …
+        2. Click …
+        3. …
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: "What happened"
+      description: "With the exact text of the message, if there is one."
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: "What you expected"
+    validations:
+      required: true
+
+  - type: textarea
+    id: example
+    attributes:
+      label: "Small example"
+      description: "A few lines of XML, Java, NXQL or HTML that show the problem."
+      placeholder: |-
+        <chain id="AC_Sample">…
+
+  - type: textarea
+    id: log
+    attributes:
+      label: "Log"
+      description: "Help | Show Log in Explorer or Finder, or the flight recorder of the Help & Feedback tab. Read it before you paste it."
+      render: text
+
+  - type: textarea
+    id: more
+    attributes:
+      label: "Screenshot or anything else"
+      description: "Drop an image here. Hide the names of customers and documents."
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: "This report holds no customer data, company name, password, token or heap dump."
+          required: true
+        - label: "I searched the existing issues and the known issues."
+          required: true

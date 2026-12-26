@@ -1,0 +1,17 @@
+<dom-module id="nuxeo-sampledocument-edit-layout">
+  <template>
+    <style include="nuxeo-styles"></style>
+    <nuxeo-input role="widget" label="Title" value="{{document.properties.dc:title}}" required></nuxeo-input>
+    <nuxeo-textarea role="widget" label="Note" value="{{document.properties.sd:note}}"></nuxeo-textarea>
+    <nuxeo-directory-suggestion role="widget" label="Nature" directory-name="nature"
+        value="{{document.properties.dc:nature}}" min-chars="0"></nuxeo-directory-suggestion>
+    <nuxeo-date-picker role="widget" label="Expired" value="{{document.properties.dc:expired}}"></nuxeo-date-picker>
+  </template>
+  <script>
+    Polymer({
+      is: 'nuxeo-sampledocument-edit-layout',
+      behaviors: [Nuxeo.LayoutBehavior],
+      properties: { document: { type: Object } },
+    });
+  </script>
+</dom-module>

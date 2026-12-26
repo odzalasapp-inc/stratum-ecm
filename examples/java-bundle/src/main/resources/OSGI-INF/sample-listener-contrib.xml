@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<component name="com.acme.sample.listener" version="1.0">
+
+  <extension target="org.nuxeo.ecm.core.event.EventServiceComponent" point="listener">
+    <listener name="sampleNoteListener" class="com.acme.sample.SampleNoteListener" async="false" postCommit="false">
+      <event>aboutToCreate</event>
+    </listener>
+  </extension>
+</component>

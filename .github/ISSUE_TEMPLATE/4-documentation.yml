@@ -1,0 +1,48 @@
+name: Documentation problem
+description: A page is wrong, unclear or missing
+title: "[Docs]: "
+labels: ["documentation", "needs triage"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: "Page"
+      description: "Its address, or the subject of the missing page."
+      placeholder: |-
+        https://stratum.odzalasapp.fr/docs/…
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: "Problem"
+      options:
+        - "Wrong"
+        - "Out of date"
+        - "Unclear"
+        - "Missing"
+        - "Broken link"
+        - "Spelling"
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: "What is wrong or missing"
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "What you would write instead"
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: "This report holds no customer data, company name, password, token or heap dump."
+          required: true

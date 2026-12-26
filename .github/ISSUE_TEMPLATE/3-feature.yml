@@ -1,0 +1,80 @@
+name: Feature request
+description: Something the plugin could do, or do better
+title: "[Feature]: "
+labels: ["enhancement", "needs triage"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: "The need"
+      description: "What you want to do, how often, and what is slow or risky today."
+    validations:
+      required: true
+
+  - type: textarea
+    id: today
+    attributes:
+      label: "How you do it today"
+      description: "By hand, with a script, with another tool."
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: "What you imagine"
+      description: "A menu, a check, a tab. A sketch is welcome."
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Part of the plugin"
+      options:
+        - "Studio project, accounts and packages"
+        - "Modeler, Designer or translations"
+        - "Impact or Map"
+        - "Workflow"
+        - "Java inspections, operations and contributions"
+        - "Web UI, Polymer and layouts"
+        - "NXQL, documents or permissions"
+        - "Server Local or Server Remote"
+        - "Dev Stack (Docker)"
+        - "Hot reload or synchronization"
+        - "Tests"
+        - "LTS migration"
+        - "AI assistants (MCP or context file)"
+        - "Project wizard and generators"
+        - "License or trial"
+        - "Something else"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: nuxeo
+    attributes:
+      label: "Nuxeo versions concerned"
+      multiple: true
+      options:
+        - "LTS 2025"
+        - "LTS 2023"
+        - "LTS 2021"
+        - "Another version"
+
+  - type: dropdown
+    id: value
+    attributes:
+      label: "What it would change for you"
+      options:
+        - "It blocks my work today"
+        - "It would save time every week"
+        - "It would be nice to have"
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: "This report holds no customer data, company name, password, token or heap dump."
+          required: true
+        - label: "I searched the existing issues and the discussions."
+          required: true

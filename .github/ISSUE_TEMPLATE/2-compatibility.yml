@@ -1,0 +1,126 @@
+name: Nuxeo compatibility
+description: A Nuxeo LTS, hotfix, Web UI or package version is not handled well
+title: "[Compatibility]: "
+labels: ["compatibility", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For a server, a Web UI or a package that the plugin does not recognise, or handles in a different way than another version.
+
+  - type: input
+    id: plugin-version
+    attributes:
+      label: "Plugin version"
+      description: "Settings | Plugins, or Nuxeo window | Help & Feedback | Report a problem."
+      placeholder: |-
+        1.0.5
+    validations:
+      required: true
+
+  - type: input
+    id: ide
+    attributes:
+      label: "IDE and its version"
+      description: "Help | About."
+      placeholder: |-
+        IntelliJ IDEA 2026.3 or WebStorm 2026.3
+    validations:
+      required: true
+
+  - type: dropdown
+    id: nuxeo
+    attributes:
+      label: "Nuxeo version"
+      options:
+        - "LTS 2025"
+        - "LTS 2023"
+        - "LTS 2021"
+        - "Older than LTS 2021"
+        - "Another version"
+        - "No Nuxeo version involved"
+    validations:
+      required: true
+
+  - type: input
+    id: nuxeo-exact
+    attributes:
+      label: "Exact Nuxeo version"
+      description: "The hotfix, and the version of Web UI for a layout problem."
+      placeholder: |-
+        2023.58, Web UI 3.1.35
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Part of the plugin"
+      options:
+        - "Studio project, accounts and packages"
+        - "Modeler, Designer or translations"
+        - "Impact or Map"
+        - "Workflow"
+        - "Java inspections, operations and contributions"
+        - "Web UI, Polymer and layouts"
+        - "NXQL, documents or permissions"
+        - "Server Local or Server Remote"
+        - "Dev Stack (Docker)"
+        - "Hot reload or synchronization"
+        - "Tests"
+        - "LTS migration"
+        - "AI assistants (MCP or context file)"
+        - "Project wizard and generators"
+        - "License or trial"
+        - "Something else"
+    validations:
+      required: true
+
+  - type: input
+    id: works-with
+    attributes:
+      label: "A version where it works"
+      description: "If you know one."
+      placeholder: |-
+        2023.40
+
+  - type: dropdown
+    id: server
+    attributes:
+      label: "Server used"
+      options:
+        - "No server"
+        - "Server Local"
+        - "Dev Stack (Docker)"
+        - "Server Remote"
+        - "A server started outside the IDE"
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: "What happens with this version"
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: "What you expected"
+    validations:
+      required: true
+
+  - type: textarea
+    id: source
+    attributes:
+      label: "Link to the Nuxeo documentation or release note"
+      description: "If the change is documented."
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: "This report holds no customer data, company name, password, token or heap dump."
+          required: true
+        - label: "I searched the existing issues and the known issues."
+          required: true

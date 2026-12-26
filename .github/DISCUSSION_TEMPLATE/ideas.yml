@@ -1,0 +1,13 @@
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: The need
+      description: What you do today, and what is slow or risky.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: Even a rough one. No customer data.
