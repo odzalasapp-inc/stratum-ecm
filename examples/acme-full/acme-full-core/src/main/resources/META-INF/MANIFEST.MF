@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: acme-full-core
+Bundle-SymbolicName: com.acme.full.acme-full-core;singleton=true
+Bundle-Version: 1.0.0
+Bundle-Vendor: com.acme.full
+Bundle-ActivationPolicy: lazy
+Bundle-ClassPath: .
+Nuxeo-Component: OSGI-INF/sample-operation-operation-contrib.xml,
+ OSGI-INF/studio-samples-contrib.xml

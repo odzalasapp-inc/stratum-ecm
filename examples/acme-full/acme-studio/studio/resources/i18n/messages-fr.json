@@ -1,0 +1,6 @@
+{
+  "label.document.type.sampledocument": "Document exemple",
+  "label.sampledocument.counter": "Compteur (incrémenté par l'opération Java Sample.Increment)",
+  "label.sampledocument.note": "Note (renseignée par le listener Java)",
+  "label.menu.counter": "Incrémenté par l'opération Java"
+}

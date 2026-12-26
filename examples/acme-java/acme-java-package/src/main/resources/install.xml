@@ -1,0 +1,5 @@
+<!-- Install instructions: https://doc.nuxeo.com/nxdoc/creating-nuxeo-packages/ -->
+<install>
+  @BUNDLES@
+  @LIBS@
+</install>

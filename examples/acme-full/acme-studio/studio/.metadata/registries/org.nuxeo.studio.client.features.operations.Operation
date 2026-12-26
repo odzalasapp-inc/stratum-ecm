@@ -1,0 +1,19 @@
+{
+    "operations": [
+        {
+            "id": "Sample.Increment",
+            "enabled": true,
+            "aliases": [],
+            "signature": [
+                "document",
+                "document"
+            ],
+            "category": "Document",
+            "label": "Sample Increment",
+            "requires": null,
+            "since": "",
+            "description": "Adds 1 to sd:counter of the document (Java operation of the Maven project).",
+            "params": []
+        }
+    ]
+}

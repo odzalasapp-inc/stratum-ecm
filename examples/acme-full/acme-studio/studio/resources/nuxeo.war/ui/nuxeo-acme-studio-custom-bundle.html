@@ -1,0 +1,23 @@
+<!--
+***
+CUSTOM CODE SPACE
+***
+Use this file to put any custom code you want to deploy on top of Studio's automatically generated configuration.
+-->
+
+<!-- Contribution of element 'nuxeo-operation-button' for slot 'DOCUMENT_ACTIONS' -->
+<nuxeo-slot-content name="incrementJavaAction" slot="DOCUMENT_ACTIONS" order="10">
+  <template>
+    <nuxeo-filter document="[[document]]" type="SampleDocument">
+      <template>
+        <nuxeo-operation-button icon="icons:add-box"
+                                label="label.menu.counter"
+                                show-label="true"
+                                operation="AC_SampleDocument_Increment"
+                                input="[[document]]"
+                                event="document-updated">
+        </nuxeo-operation-button>
+      </template>
+    </nuxeo-filter>
+  </template>
+</nuxeo-slot-content>

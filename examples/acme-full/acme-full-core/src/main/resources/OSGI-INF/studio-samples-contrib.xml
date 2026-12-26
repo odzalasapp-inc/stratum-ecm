@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<component name="com.acme.full.acme-full-core.studio-samples" version="1.0">
+
+  <extension target="org.nuxeo.ecm.core.operation.OperationServiceComponent" point="operations">
+    <operation class="com.acme.full.SampleIncrement"/>
+  </extension>
+
+  <extension target="org.nuxeo.ecm.core.event.EventServiceComponent" point="listener">
+    <listener name="sampleNoteListener" async="false" postCommit="false" class="com.acme.full.SampleNoteListener" priority="100">
+      <event>aboutToCreate</event>
+    </listener>
+  </extension>
+</component>

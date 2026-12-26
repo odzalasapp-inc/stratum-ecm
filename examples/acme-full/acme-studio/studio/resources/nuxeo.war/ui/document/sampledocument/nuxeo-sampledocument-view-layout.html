@@ -1,0 +1,32 @@
+<!--
+`nuxeo-sampledocument-view-layout`
+@group Nuxeo UI
+@element nuxeo-sampledocument-view-layout
+-->
+<dom-module id="nuxeo-sampledocument-view-layout">
+  <template>
+    <style include="nuxeo-styles"></style>
+    <div role="widget">
+      <label>[[i18n('label.sampledocument.counter')]]</label>
+      <div style="font-weight: bold;">[[document.properties.sd:counter]]</div>
+    </div>
+    <div role="widget">
+      <label>[[i18n('label.sampledocument.note')]]</label>
+      <div style="font-weight: bold;">[[document.properties.sd:note]]</div>
+    </div>
+  </template>
+  <script>
+    Polymer({
+      is: 'nuxeo-sampledocument-view-layout',
+      behaviors: [Nuxeo.LayoutBehavior],
+      properties: {
+        /**
+         * @doctype SampleDocument
+         */
+        document: {
+          type: Object,
+        },
+      },
+    });
+  </script>
+</dom-module>

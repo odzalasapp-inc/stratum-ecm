@@ -26,7 +26,7 @@ The source code of the plugin is not public. This repository is the public place
 - [discussions](https://github.com/odzalasapp-inc/stratum-ecm/discussions): questions, ideas, what you do with it;
 - a short [documentation](docs/README.md), with the known issues; the complete guide is on
   [the site](https://stratum.odzalasapp.fr/docs/);
-- [examples](examples/README.md) of Nuxeo code to copy, under the MIT license;
+- three [example projects](examples/README.md) to open in an IDE, under the MIT license;
 - the [changelog](CHANGELOG.md).
 
 ## Install

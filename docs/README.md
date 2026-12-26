@@ -8,7 +8,9 @@ version, with what is most useful next to the issues.
 - [First steps](getting-started.md)
 - [Troubleshooting](troubleshooting.md)
 - [Known issues](known-issues.md)
+- [NXQL queries for daily work](nxql-queries.md)
 - [Collect diagnostics for a report](diagnostics.md)
+- [Example projects](../examples/README.md): Studio, Java and Web UI together, Web UI alone, Java alone
 
 ## On the site
 

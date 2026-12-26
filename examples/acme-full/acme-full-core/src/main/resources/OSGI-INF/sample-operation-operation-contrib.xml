@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<component name="com.acme.full.operation.sample-operation">
+
+  <extension target="org.nuxeo.ecm.core.operation.OperationServiceComponent" point="operations">
+    <operation class="com.acme.full.SampleOperation"/>
+  </extension>
+
+</component>

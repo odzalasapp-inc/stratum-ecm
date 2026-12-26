@@ -1,0 +1,25 @@
+<document id="SampleDocument">
+  <data>
+    <label>Sample Document</label>
+    <category>SimpleDocument</category>
+    <icon>sampledocument.svg</icon>
+    <bigIcon>sampledocument.svg</bigIcon>
+    <description>Sample document of the Studio + Maven project: its counter is incremented by a Java operation.</description>
+    <showCreateAction>true</showCreateAction>
+    <showViewTab>true</showViewTab>
+    <containerTypes><string>Folder</string></containerTypes>
+    <schema>
+      <id>sampledocument</id>
+      <prefix>sd</prefix>
+      <fields class="linked-hash-map">
+        <entry><string>counter</string><field><id>counter</id><type>integer</type><isMultiValue>false</isMultiValue><defaultValue>0</defaultValue></field></entry>
+        <entry><string>note</string><field><id>note</id><type>string</type><isMultiValue>false</isMultiValue></field></entry>
+      </fields>
+    </schema>
+    <doctype>
+      <parent>Document</parent>
+      <schemas/>
+      <facets><string>Commentable</string></facets>
+    </doctype>
+  </data>
+</document>

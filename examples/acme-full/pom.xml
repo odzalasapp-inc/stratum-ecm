@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <parent>
+    <groupId>org.nuxeo</groupId>
+    <artifactId>nuxeo-parent</artifactId>
+    <version>2023.58.6</version>
+    <relativePath/>
+  </parent>
+
+  <groupId>com.acme.full</groupId>
+  <artifactId>acme-full-parent</artifactId>
+  <version>1.0.0-SNAPSHOT</version>
+  <packaging>pom</packaging>
+  <name>acme-full parent</name>
+
+  <properties>
+    <!-- Skip the Nuxeo enforcer rules, made for the Nuxeo sources -->
+    <nuxeo.skip.enforcer>true</nuxeo.skip.enforcer>
+    <nuxeo.target.version>2023.0</nuxeo.target.version>
+    <studio.project.version>0.0.0-SNAPSHOT</studio.project.version>
+  </properties>
+
+  <modules>
+    <module>acme-full-core</module>
+    <module>acme-full-package</module>
+  </modules>
+
+  <dependencyManagement>
+    <dependencies>
+      <!-- The Studio project acme-studio of this project, built and installed by its Studio Build -->
+      <dependency>
+        <groupId>com.acme.full</groupId>
+        <artifactId>acme-studio</artifactId>
+        <version>${studio.project.version}</version>
+      </dependency>
+    </dependencies>
+  </dependencyManagement>
+
+  <repositories>
+    <repository>
+      <id>maven-private</id>
+      <url>https://packages.nuxeo.com/repository/maven-private/</url>
+      <releases>
+        <enabled>true</enabled>
+      </releases>
+      <snapshots>
+        <enabled>false</enabled>
+      </snapshots>
+    </repository>
+    <repository>
+      <id>public</id>
+      <url>https://packages.nuxeo.com/repository/maven-public-lts/</url>
+      <releases>
+        <enabled>true</enabled>
+      </releases>
+      <snapshots>
+        <enabled>false</enabled>
+      </snapshots>
+    </repository>
+  </repositories>
+
+  <pluginRepositories>
+    <pluginRepository>
+      <id>maven-private</id>
+      <url>https://packages.nuxeo.com/repository/maven-private/</url>
+      <releases>
+        <enabled>true</enabled>
+      </releases>
+      <snapshots>
+        <enabled>false</enabled>
+      </snapshots>
+    </pluginRepository>
+    <pluginRepository>
+      <id>public</id>
+      <url>https://packages.nuxeo.com/repository/maven-public-lts/</url>
+      <releases>
+        <enabled>true</enabled>
+      </releases>
+      <snapshots>
+        <enabled>false</enabled>
+      </snapshots>
+    </pluginRepository>
+  </pluginRepositories>
+</project>

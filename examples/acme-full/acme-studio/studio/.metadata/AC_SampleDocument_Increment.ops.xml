@@ -1,0 +1,8 @@
+<chain id="AC_SampleDocument_Increment">
+  <chain>
+    <operations>
+      <!-- The Java operation of the Maven project (Studio calls Java) -->
+      <operation id="Sample.Increment"/>
+    </operations>
+  </chain>
+</chain>

@@ -1,0 +1,27 @@
+<!--
+`nuxeo-sampledocument-import-layout`
+@group Nuxeo UI
+@element nuxeo-sampledocument-import-layout
+-->
+<dom-module id="nuxeo-sampledocument-import-layout">
+  <template>
+    <style include="nuxeo-styles"></style>
+    <nuxeo-input role="widget" value="{{document.properties.dc:title}}" label="[[i18n('label.dublincore.title')]]" name="title" required></nuxeo-input>
+    <nuxeo-textarea role="widget" value="{{document.properties.dc:description}}" label="[[i18n('label.dublincore.description')]]" name="description"></nuxeo-textarea>
+    <nuxeo-textarea role="widget" value="{{document.properties.sd:note}}" label="[[i18n('label.sampledocument.note')]]" name="note"></nuxeo-textarea>
+  </template>
+  <script>
+    Polymer({
+      is: 'nuxeo-sampledocument-import-layout',
+      behaviors: [Nuxeo.LayoutBehavior],
+      properties: {
+        /**
+         * @doctype SampleDocument
+         */
+        document: {
+          type: Object,
+        },
+      },
+    });
+  </script>
+</dom-module>

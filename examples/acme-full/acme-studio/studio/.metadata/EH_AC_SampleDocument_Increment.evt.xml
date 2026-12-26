@@ -1,0 +1,18 @@
+<eventHandler id="EH_AC_SampleDocument_Increment">
+  <model>
+    <chain>AC_SampleDocument_Increment</chain>
+    <events>
+      <string>documentCreated</string>
+    </events>
+    <rules>
+      <rules>
+        <org.nuxeo.studio.client.modules.action.RuleModel>
+          <key>hasType</key>
+          <operator>==</operator>
+          <value>SampleDocument</value>
+        </org.nuxeo.studio.client.modules.action.RuleModel>
+      </rules>
+    </rules>
+    <isAsync>false</isAsync>
+  </model>
+</eventHandler>

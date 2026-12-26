@@ -9,6 +9,7 @@ It works with IntelliJ IDEA and WebStorm, 2025.3 to 2026.3.
 
 - **An existing project**: open its root folder, the one that holds the `pom.xml` or the Studio project. The **Nuxeo**
   menu and the **Nuxeo** window appear.
+- **An example**: copy one of the three [example projects](../examples/README.md) and open it.
 - **A new project**: **File | New | Project**, then **Nuxeo**. A Studio project, a Maven project or both, with samples if
   you want them. No Nuxeo Connect account is needed.
 
@@ -27,4 +28,4 @@ your Nuxeo customer credentials. **Server Remote** connects to a server that alr
 
 **Help | Register** starts the free trial. Without a license, the free part keeps working, with no time limit.
 
-Next: the [examples](../examples/README.md), or the [user guide](https://stratum.odzalasapp.fr/docs/user-guide.html).
+Next: the [example projects](../examples/README.md), or the [user guide](https://stratum.odzalasapp.fr/docs/user-guide.html).

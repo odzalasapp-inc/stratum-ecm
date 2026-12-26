@@ -1,8 +1,0 @@
-Manifest-Version: 1.0
-Bundle-ManifestVersion: 1
-Bundle-Name: acme-sample-core
-Bundle-SymbolicName: com.acme.sample.acme-sample-core;singleton:=true
-Bundle-Version: 1.0.0
-Nuxeo-Component: OSGI-INF/sample-core-types-contrib.xml,
- OSGI-INF/sample-operation-contrib.xml,
- OSGI-INF/sample-listener-contrib.xml

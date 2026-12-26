@@ -1,0 +1,14 @@
+<chain id="AC_SampleDocument_Increment">
+  <chain>
+    <operations>
+      <operation id="Context.FetchDocument"/>
+      <operation id="Document.SetProperty">
+        <params>
+          <param type="string" name="xpath"><value>sd:counter</value></param>
+          <param type="serializable" name="value"><value>@{Document["sd:counter"] + 1}</value></param>
+          <param type="boolean" name="save"><value>true</value></param>
+        </params>
+      </operation>
+    </operations>
+  </chain>
+</chain>

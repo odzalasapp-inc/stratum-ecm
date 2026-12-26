@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<application>
+  <targetPlatform>
+    <version>lts-2023.0</version>
+  </targetPlatform>
+  <dependencies class="linked-hash-set">
+    <string>nuxeo-web-ui:3.1.38</string>
+  </dependencies>
+</application>
