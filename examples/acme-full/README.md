@@ -11,7 +11,8 @@ acme-full
 │   ├── studio/resources     Web UI layouts, button, icon, translations
 │   └── src                  tests of the model (test) and of Web UI (it)
 ├── acme-full-core           Java bundle: operations, listener, test
-└── acme-full-package        Marketplace package: the bundle and the Studio project
+├── acme-full-package        Marketplace package: the bundle and the Studio project
+└── .run                     run configurations of the three test classes
 ```
 
 ## What it does
@@ -38,6 +39,10 @@ acme-full
 | Make the package | `mvn package` at the root: `acme-full-package/target/acme-full-package-1.0.0-SNAPSHOT.zip` |
 | See it run | Add a **Server Local** configuration, select the package in **Project Packages**, start, open `http://localhost:8080/nuxeo` |
 | Test Web UI | With the server started, run `AcmeStudioWebUiIT` (Playwright), or check the Web UI tests in the Studio Build |
+
+The three test classes have a run configuration in the list of the IDE. It passes the classpath in a file (**Shorten
+command line: @argfile**): Nuxeo tests have hundreds of libraries, too many for the command line of Windows. Set the same
+option on the test configurations you add.
 
 The two test classes of the Studio project were written by **Nuxeo | Studio | Generate Studio Tests** (Pro). They are
 plain JUnit: running them needs no license.

@@ -1,0 +1,13 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="AcmeStudioWebUiIT" type="JUnit" factoryName="JUnit">
+    <module name="acme-studio.test" />
+    <shortenClasspath name="ARGS_FILE" />
+    <option name="PACKAGE_NAME" value="studio.acmestudio" />
+    <option name="MAIN_CLASS_NAME" value="studio.acmestudio.AcmeStudioWebUiIT" />
+    <option name="METHOD_NAME" value="" />
+    <option name="TEST_OBJECT" value="class" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
