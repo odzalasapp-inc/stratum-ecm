@@ -24,7 +24,9 @@ Copy `src` into a Maven module whose parent is `org.nuxeo:nuxeo-parent`, with th
 </dependency>
 ```
 
-Then run `mvn test`. The tests were run on Nuxeo 2023.58.
+Then run `mvn test`. The tests were run on Nuxeo 2023.58 and 2025.31.
+
+On LTS 2025, replace `javax.inject.Inject` with `jakarta.inject.Inject` in `SampleBundleTest.java`; nothing else changes.
 
 On a running server, the operation answers at:
 
