@@ -30,7 +30,7 @@ Keep the name of a Studio folder (`acme-studio`, `acme-web-ui`): it is the id of
 | Nuxeo Connect account | no | no | no |
 
 The LTS versions of Nuxeo are only in the private Maven repository of Hyland. Enter your customer credentials in
-**Settings | Tools | Nuxeo | Maven**: the plugin writes them for Maven. Without them, the projects open and their files can
+**Settings | Tools | Stratum ECM | Maven**: the plugin writes them for Maven. Without them, the projects open and their files can
 be read and edited, but Maven cannot build them.
 
 ## Another Nuxeo version

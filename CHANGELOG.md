@@ -3,6 +3,31 @@
 What changed in each version of the plugin. The same notes are on
 [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/36515-stratum-ecm-developer-pro/versions).
 
+## 1.0.6 (January 2027)
+
+Nuxeo names, Web UI functions and searches that LTS 2025 ignores: checks that say what the server says.
+
+- **Nuxeo schemas**: the 71 schemas the server declares are known, for the LTS of the project (2021, 2023 or 2025).
+  `uid:uid`, `aud:duration` or `nt:name` are no longer reported as unknown in Java, Web UI and NXQL.
+- **Schemas of the connected server**: after a call to a server, the completion and the checks know its schemas, those
+  of its packages too.
+- **NXQL**: the system properties of the server are complete, and a name that Nuxeo refuses in a query has a clear
+  message, with the name to use.
+- **Search mapping of LTS 2025**: a mapping written for LTS 2023, which LTS 2025 ignores, is reported in the project and
+  on the dependency of the `pom.xml` whose jar holds it.
+- **Web UI navigation**: Ctrl+Click opens the schema of a property, a vocabulary and the functions of `observers`; Find
+  Usages and Rename of a Polymer function include its template.
+- **Polymer**: the functions called by name (`on-*`, bindings, `observer`, `computed`) are no longer grayed out as unused.
+- **Settings**: the pages are under **Settings | Tools | Stratum ECM**, instead of **Nuxeo**. Your settings do not change.
+- **Help & Feedback**: a problem opens a prefilled GitHub issue, and ideas go to the GitHub discussions.
+- **Pro options**: **Streams** and **Enhanced HotSwap** of Server Local need a license or a trial, as documented. Without
+  one, the Pro options of the forms are off, and their saved value comes back with the license.
+- After several days of use, a notification asks once for a rating, and once more a month later if you do not answer.
+  Nothing is sent.
+- Fixed: Nuxeo tests started on Windows ("Command line is too long"); server libraries in the packages of **New
+  Project** and **Package Module…**; links that opened the wrong settings page; message of an unfinished MVEL
+  expression.
+
 ## 1.0.5 (December 2026)
 
 Read a Studio workflow as a graph, and know what to test after a Studio change, why a query is slow and why a user

@@ -16,4 +16,4 @@ body:
     attributes:
       label: Versions
       description: Plugin, IDE and Nuxeo.
-      placeholder: Plugin 1.0.5, IntelliJ IDEA 2026.3, LTS 2023
+      placeholder: Plugin 1.0.6, IntelliJ IDEA 2026.3, LTS 2023

@@ -14,7 +14,7 @@ body:
       label: "Plugin version"
       description: "Settings | Plugins, or Nuxeo window | Help & Feedback | Report a problem."
       placeholder: |-
-        1.0.5
+        1.0.6
     validations:
       required: true
 

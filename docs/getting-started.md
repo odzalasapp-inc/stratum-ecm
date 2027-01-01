@@ -15,7 +15,7 @@ It works with IntelliJ IDEA and WebStorm, 2025.3 to 2026.3.
 
 ## 3. Link your Studio project (optional)
 
-Add your Nuxeo Connect account in **Settings | Tools | Nuxeo | Accounts**; the token stays in the password safe of the
+Add your Nuxeo Connect account in **Settings | Tools | Stratum ECM | Accounts**; the token stays in the password safe of the
 IDE. The plugin then clones the Studio project, and its document types, schemas, chains and page providers are known in
 your Java code, your queries and your layouts.
 

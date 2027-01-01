@@ -4,10 +4,11 @@ Everything is in **Nuxeo window | Help & Feedback**. The files stay on your mach
 
 ## Versions
 
-**Report a problem** opens an e-mail with the versions already written. Copy these lines into your issue:
+**Report a problem on GitHub** opens an issue with the versions of the plugin and of the IDE already written. To give
+more, copy these lines into your issue:
 
 ```text
-Plugin: Stratum ECM Developer Pro 1.0.5
+Plugin: Stratum ECM Developer Pro 1.0.6
 IDE: IntelliJ IDEA 2026.3 (IU-263.0000.00)
 JVM: OpenJDK 64-Bit Server VM 25
 OS: Windows 11 10.0 amd64
